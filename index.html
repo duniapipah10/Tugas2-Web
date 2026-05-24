@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITTA - Dashboard Universitas Terbuka</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand">SITTA <span>UT Daerah</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Beranda</a></li>
+                <li><a href="stok.html">Stok Bahan Ajar</a></li>
+                <li><a href="tracking.html">Tracking DO</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="hero">
+            <h1>Sistem Informasi Tiras & Transaksi Bahan Ajar</h1>
+            <p>Selamat datang di portal SITTA UT. Silakan pilih menu di bawah ini untuk mengelola inventaris stok bahan ajar atau memantau pengiriman barang pesanan mahasiswa.</p>
+        </div>
+
+        <div class="menu-grid">
+            <a href="stok.html" class="card menu-card">
+                <div class="icon-wrapper">
+                    <!-- Icon for Inventory -->
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                        <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                    </svg>
+                </div>
+                <h2>Stok Bahan Ajar</h2>
+                <p>Kelola persediaan buku materi pokok UT daerah. Lakukan filter instan, pengecekan tingkat stok kritis (safety stock), edit kuantitas rak secara langsung, serta menambahkan bahan ajar baru dengan formulir validasi.</p>
+                <div class="action-link">
+                    Kelola Stok 
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </div>
+            </a>
+
+            <a href="tracking.html" class="card menu-card">
+                <div class="icon-wrapper">
+                    <!-- Icon for Tracking -->
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="1" y="3" width="15" height="13" rx="2" ry="2"></rect>
+                        <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                        <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                        <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                    </svg>
+                </div>
+                <h2>Tracking Delivery Order</h2>
+                <p>Pantau alur logistik pengiriman paket bahan ajar mahasiswa. Input Delivery Order (DO) baru dengan nomor DO otomatis, pilih paket dengan detail materi pelajaran yang interaktif, dan lacak status rincian perjalanan.</p>
+                <div class="action-link">
+                    Lacak Pengiriman 
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </div>
+            </a>
+        </div>
+    </main>
+</body>
+</html>
